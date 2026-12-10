@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="tkjDEHVBpuWFRIhAJxSq" name="Page-8">
+    <mxGraphModel dx="1694" dy="1221" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="KREIRANA" vertex="1">
+          <mxGeometry height="40" width="170" x="-278" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Zahtev poslat" vertex="1">
+          <mxGeometry height="75" width="170" x="-278" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="OTKAZANA" vertex="1">
+          <mxGeometry height="40" width="170" x="43" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Korisnik je otkazao" vertex="1">
+          <mxGeometry height="75" width="170" x="43" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ZAVRSENA" vertex="1">
+          <mxGeometry height="40" width="170" x="409" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Termin se zavrsio" vertex="1">
+          <mxGeometry height="75" width="170" x="409" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ODOBRENA" vertex="1">
+          <mxGeometry height="40" width="170" x="43" y="-71" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Administrator je odobrio" vertex="1">
+          <mxGeometry height="75" width="170" x="43" y="-31" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ODBIJENA" vertex="1">
+          <mxGeometry height="40" width="170" x="43" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Administrator je odbio" vertex="1">
+          <mxGeometry height="75" width="170" x="43" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-11" edge="1" parent="1" source="ScRDTFIVdnJLd_Guah2e-2" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="178" y="272" as="sourcePoint" />
+            <mxPoint x="40" y="211.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-12" edge="1" parent="1" source="ScRDTFIVdnJLd_Guah2e-1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="ScRDTFIVdnJLd_Guah2e-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-108" y="44" />
+            </Array>
+            <mxPoint x="178" y="272" as="sourcePoint" />
+            <mxPoint x="228" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-13" edge="1" parent="1" source="ScRDTFIVdnJLd_Guah2e-2" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="ScRDTFIVdnJLd_Guah2e-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-108" y="380" />
+            </Array>
+            <mxPoint x="178" y="272" as="sourcePoint" />
+            <mxPoint x="228" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-16" edge="1" parent="1" source="ScRDTFIVdnJLd_Guah2e-4" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="ScRDTFIVdnJLd_Guah2e-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="178" y="272" as="sourcePoint" />
+            <mxPoint x="228" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;fontStyle=1" value="otkazivanje" vertex="1">
+          <mxGeometry height="30" width="60" x="-62" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;fontStyle=1" value="administrator potvrdjuje" vertex="1">
+          <mxGeometry height="30" width="121" x="-89" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;fontStyle=1" value="administrator odbija" vertex="1">
+          <mxGeometry height="30" width="121" x="-89" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ScRDTFIVdnJLd_Guah2e-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;fontStyle=1" value="termin protekao" vertex="1">
+          <mxGeometry height="30" width="139" x="242" y="178" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
